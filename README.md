@@ -8,7 +8,7 @@
 
 [![CI](https://github.com/kostyk348/homeostat/actions/workflows/tests.yml/badge.svg)](https://github.com/kostyk348/homeostat/actions/workflows/tests.yml)
 [![Release](https://img.shields.io/github/v/release/kostyk348/homeostat?sort=semver&color=0ea5e9&label=release)](https://github.com/kostyk348/homeostat/releases)
-[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/kostyk348/homeostat/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/kostyk348/homeostat/blob/master/LICENSE)
 [![Language](https://img.shields.io/badge/lang-Rust-blueviolet)](https://github.com/kostyk348/homeostat)
 
 ![панель homeostat](docs/panel.png)
